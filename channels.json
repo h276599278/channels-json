@@ -1,13 +1,29 @@
-[
-  {
-    "name": "默认分组",
-    "channel": [
-      {
-        "name": "频道1",
-        "urls": [
-          "https://alivealone302.litenews.cn/175/4b31e523957c4edeaca32b7dc5693b01/playlist.m3u8?k=3dea7c9d400409239bad6a55ba4a935e&t=1797990331"
-        ]
-      }
+{
+  "source": "自定义 m3u8",
+  "generated_at": "2026-12-23",
+  "total": 1,
+  "ok": 1,
+  "channels": [
+    {
+      "id": 1,
+      "key": "channel1",
+      "name": "频道1",
+      "group": "默认分组",
+      "logo": "",
+      "branch": "mj4",
+      "status": "ok",
+      "url": "https://alivealone302.litenews.cn/175/4b31e523957c4edeaca32b7dc5693b01/playlist.m3u8?k=3dea7c9d400409239bad6a55ba4a935e&t=1797990331",
+      "urls": [
+        "https://alivealone302.litenews.cn/175/4b31e523957c4edeaca32b7dc5693b01/playlist.m3u8?k=3dea7c9d400409239bad6a55ba4a935e&t=1797990331"
+      ]
+    }
+  ],
+  "layout": {
+    "groups": [
+      "默认分组"
+    ],
+    "channels": [
+      "channel1"
     ]
   }
-]
+}
