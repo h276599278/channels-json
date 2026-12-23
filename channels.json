@@ -1,7 +1,7 @@
 [
   {
-    "group": "默认分组",
-    "channels": [
+    "name": "默认分组",
+    "channel": [
       {
         "name": "频道1",
         "urls": [
